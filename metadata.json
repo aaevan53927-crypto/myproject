@@ -1,0 +1,5 @@
+{
+  "name": "HR 助手 - 抽奖与分组工具",
+  "description": "专为 HR 设计的名单管理工具，支持 CSV 上传、随机抽奖动画及自动分组可视化。",
+  "requestFramePermissions": []
+}
