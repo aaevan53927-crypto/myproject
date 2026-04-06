@@ -15,6 +15,23 @@ View your app in AI Studio: https://ai.studio/apps/a54a131a-4693-4bd1-9598-6df90
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. Set the `GEMINI_API_KEY` in `.env.local` to your Gemini API key (copied from `.env.example`).
 3. Run the app:
    `npm run dev`
+
+## Deployment (GitHub Actions)
+
+This repository includes a GitHub Actions workflow (`.github/workflows/deploy.yml`) setup to automatically build and deploy this Vite app to GitHub Pages.
+
+To launch online:
+1. Push your code to the `main` branch.
+2. Go to your repository settings > Pages.
+3. Under "Build and deployment", choose **GitHub Actions** as the source.
+4. The site will automatically deploy to your `<username>.github.io/<repo-name>` URL whenever you push to `main`. Note: If deploying to a subdirectory, be sure to update `base` in `vite.config.ts`.
+
+## .gitignore Setup
+The `.gitignore` has been updated to omit:
+- Node modules, build (`dist`), and coverage directories.
+- Editor config and cache (`.vscode`, `.idea`, `.DS_Store`).
+- Log files (`*.log`).
+- Private env secrets (keeps `.env.example` but ignores `.env.local`, `.env`, etc).
